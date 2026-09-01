@@ -2,6 +2,8 @@ import os
 import subprocess
 import json
 
+import utils.transport
+import utils.session
 # Setup directories
 BASE_DIR = "/Users/mac/Desktop/codes/drips_network/zaps"
 ISSUES_DIR = os.path.join(BASE_DIR, "issues")
